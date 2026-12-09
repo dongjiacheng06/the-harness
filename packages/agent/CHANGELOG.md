@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.0
+
+- Play videos inline in chat (via native video artifacts, self-contained HTML widgets, and local Markdown media with HTTP Range seeking) and resolve relative, doc-relative, line-anchored, and cross-project local file links reliably in the desktop app.
+
 ## 0.3.0
 
 - ACP conversations negotiate protocol-native system prompt append (`sessionCapabilities.systemPrompt` and Antigravity `_meta.antigravity.systemPrompt.append`) or unified isolated `AGENTS.md` (with `.gemini/settings.json` for Gemini CLI, never writing into user project folders), while native API conversations deliver per-turn dynamic context chronologically via mid-conversation system messages (folding transparently for providers that restrict system messages to index 0) and remove alienating reference-attachment and disk-filename framing.
